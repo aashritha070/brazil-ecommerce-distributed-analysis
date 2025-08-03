@@ -1,0 +1,15 @@
+source,name,records,columns,file_path
+PostgreSQL,customer_segments,92149,13,../output/csv_exports\customer_segments.csv
+PostgreSQL,cluster_summary,2,8,../output/csv_exports\cluster_summary.csv
+PostgreSQL,regional_analysis,10,4,../output/csv_exports\regional_analysis.csv
+PostgreSQL,monthly_sales_trends,24,13,../output/csv_exports\monthly_sales_trends.csv
+PostgreSQL,seasonal_patterns,4,5,../output/csv_exports\seasonal_patterns.csv
+PostgreSQL,category_performance,15,4,../output/csv_exports\category_performance.csv
+PostgreSQL,regional_temporal_summary,5,5,../output/csv_exports\regional_temporal_summary.csv
+PostgreSQL,regional_product_performance,245,9,../output/csv_exports\regional_product_performance.csv
+PostgreSQL,cross_regional_trade_summary,24,9,../output/csv_exports\cross_regional_trade_summary.csv
+PostgreSQL,seller_regional_strategy,5,9,../output/csv_exports\seller_regional_strategy.csv
+PostgreSQL,economic_product_positioning,20,7,../output/csv_exports\economic_product_positioning.csv
+Integrated,cross_analysis_summary,2,multiple,../output/csv_exports\cross_analysis_summary.csv
+Visualization,visualization_geographic_heatmap,5,multiple,../output/csv_exports\visualization_geographic_heatmap.csv
+Visualization,visualization_time_series,28,multiple,../output/csv_exports\visualization_time_series.csv

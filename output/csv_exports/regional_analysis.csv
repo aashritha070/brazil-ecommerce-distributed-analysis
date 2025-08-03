@@ -1,0 +1,11 @@
+region,cluster_label,customer_count,avg_spent_in_region
+Center-West,Budget Conscious,4015,72.93
+Center-West,Regular Buyers,1333,257.01
+North,Budget Conscious,1147,73.37
+North,Regular Buyers,527,263.77
+Northeast,Budget Conscious,6266,74.24
+Northeast,Regular Buyers,2360,259.64
+South,Budget Conscious,10117,72.11
+South,Regular Buyers,2986,253.57
+Southeast,Budget Conscious,49749,71.16
+Southeast,Regular Buyers,13649,250.84

@@ -1,0 +1,13 @@
+Analysis_Type,Metric,Value,Category
+regional_analysis,top_performing_region,Southeast,Key_Finding
+regional_analysis,top_region_revenue,8773427.29999996,Key_Finding
+regional_analysis,total_regions,5,Key_Finding
+regional_analysis,revenue_concentration,65.69829318298898,Key_Finding
+customer_analysis,most_valuable_segment,Regular Buyers,Key_Finding
+customer_analysis,highest_avg_spending,252.95,Key_Finding
+customer_analysis,total_segments,2,Key_Finding
+temporal_analysis,total_revenue_analyzed,13591643.699999854,Key_Finding
+temporal_analysis,average_monthly_revenue,566318.4874999939,Key_Finding
+temporal_analysis,months_analyzed,24,Key_Finding
+Strategic,Recommendation_1,Focus on expanding success model in Southeast,Business_Action
+Strategic,Recommendation_2,Develop retention programs for Regular Buyers segment,Business_Action

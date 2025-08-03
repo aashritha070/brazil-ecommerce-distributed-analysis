@@ -1,0 +1,111 @@
+{
+  "extraction_summary": {
+    "extraction_date": "2025-08-03 19:24:38",
+    "total_postgresql_tables": 11,
+    "total_mongodb_collections": 0,
+    "total_integrated_datasets": 1,
+    "total_visualization_datasets": 2,
+    "output_directory": "../output/csv_exports"
+  },
+  "postgresql_extractions": [
+    {
+      "table": "customer_segments",
+      "rows": 92149,
+      "columns": 13,
+      "file": "../output/csv_exports\\customer_segments.csv"
+    },
+    {
+      "table": "cluster_summary",
+      "rows": 2,
+      "columns": 8,
+      "file": "../output/csv_exports\\cluster_summary.csv"
+    },
+    {
+      "table": "regional_analysis",
+      "rows": 10,
+      "columns": 4,
+      "file": "../output/csv_exports\\regional_analysis.csv"
+    },
+    {
+      "table": "monthly_sales_trends",
+      "rows": 24,
+      "columns": 13,
+      "file": "../output/csv_exports\\monthly_sales_trends.csv"
+    },
+    {
+      "table": "seasonal_patterns",
+      "rows": 4,
+      "columns": 5,
+      "file": "../output/csv_exports\\seasonal_patterns.csv"
+    },
+    {
+      "table": "category_performance",
+      "rows": 15,
+      "columns": 4,
+      "file": "../output/csv_exports\\category_performance.csv"
+    },
+    {
+      "table": "regional_temporal_summary",
+      "rows": 5,
+      "columns": 5,
+      "file": "../output/csv_exports\\regional_temporal_summary.csv"
+    },
+    {
+      "table": "regional_product_performance",
+      "rows": 245,
+      "columns": 9,
+      "file": "../output/csv_exports\\regional_product_performance.csv"
+    },
+    {
+      "table": "cross_regional_trade_summary",
+      "rows": 24,
+      "columns": 9,
+      "file": "../output/csv_exports\\cross_regional_trade_summary.csv"
+    },
+    {
+      "table": "seller_regional_strategy",
+      "rows": 5,
+      "columns": 9,
+      "file": "../output/csv_exports\\seller_regional_strategy.csv"
+    },
+    {
+      "table": "economic_product_positioning",
+      "rows": 20,
+      "columns": 7,
+      "file": "../output/csv_exports\\economic_product_positioning.csv"
+    }
+  ],
+  "mongodb_extractions": [],
+  "integrated_datasets": [
+    {
+      "dataset": "cross_analysis_summary",
+      "rows": 2,
+      "file": "../output/csv_exports\\cross_analysis_summary.csv"
+    }
+  ],
+  "visualization_datasets": [
+    {
+      "dataset": "visualization_geographic_heatmap",
+      "rows": 5,
+      "file": "../output/csv_exports\\visualization_geographic_heatmap.csv"
+    },
+    {
+      "dataset": "visualization_time_series",
+      "rows": 28,
+      "file": "../output/csv_exports\\visualization_time_series.csv"
+    }
+  ],
+  "next_steps": [
+    "Import CSV files into Tableau, PowerBI, R, or Python",
+    "Use geographic datasets for regional heatmaps",
+    "Use time series datasets for temporal trend analysis",
+    "Use integrated datasets for cross-analysis insights",
+    "Create executive dashboard combining all analyses"
+  ],
+  "recommended_visualizations": [
+    "Regional economic resilience heatmap using geographic datasets",
+    "Customer segment performance over time using integrated temporal data",
+    "Cross-analysis correlation matrix using sensitivity datasets",
+    "Executive summary dashboard combining all key metrics"
+  ]
+}

@@ -1,0 +1,40 @@
+code/.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.env/
+.venv/
+venv/
+env/
+
+# --- Spark and Hadoop ---
+.metastore_db/
+spark-warehouse/
+derby.log
+*.crc
+
+# --- Output files (optional) ---
+output/*.log
+output/*.tmp
+output/*.bak
+output/__temp__/
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+
+# --- IDEs and Editors ---
+.vscode/
+.id
